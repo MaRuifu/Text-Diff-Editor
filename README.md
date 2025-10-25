@@ -1,4 +1,4 @@
-[README in 中文](README-ZH.md)
+[README in 中文](README_ZH.md)
 
 # Text Diff Viewer
 
